@@ -1,7 +1,17 @@
-# Linguist overrides — ensure GitHub detects Python as main language
-# Data and generated HTML are not code
-data/** linguist-vendored
-data/** linguist-documentation
-*.csv linguist-vendored
-*.html linguist-documentation
-reports/figures/** linguist-documentation
+# Ensure GitHub detects Python as main language
+# Exclude synthetic data and large generated reports from language stats
+
+# Data - vendored (excluded)
+data/** linguist-vendored=true
+*.csv linguist-vendored=true
+
+# Generated HTML reports - exclude
+*.html linguist-generated=true
+reports/figures/** linguist-generated=true
+reports/** linguist-generated=true
+
+# Keep Python as detectable
+*.py linguist-vendored=false
+*.py linguist-generated=false
+*.py linguist-documentation=false
+*.py linguist-detectable=true
