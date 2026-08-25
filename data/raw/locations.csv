@@ -1,0 +1,21 @@
+neighborhood,location,zone,base_price_m2_usd,avg_volatility
+Palermo,CABA,premium,3200,0.18
+Recoleta,CABA,premium,3400,0.16
+Puerto Madero,CABA,luxury,4200,0.22
+Belgrano,CABA,premium,2900,0.17
+Núñez,CABA,mid-high,2600,0.15
+Caballito,CABA,mid,2100,0.14
+Villa Urquiza,CABA,mid,2000,0.14
+Almagro,CABA,mid,1900,0.13
+Villa Crespo,CABA,mid,1950,0.14
+San Telmo,CABA,mid-high,2300,0.19
+Barracas,CABA,mid-low,1600,0.16
+La Boca,CABA,low,1300,0.18
+Flores,CABA,mid-low,1500,0.13
+Mataderos,CABA,low,1200,0.12
+Liniers,CABA,low,1250,0.12
+Saavedra,CABA,mid,1850,0.14
+Coghlan,CABA,mid-high,2400,0.15
+Colegiales,CABA,mid-high,2500,0.15
+Chacarita,CABA,mid,2000,0.14
+Boedo,CABA,mid-low,1550,0.13

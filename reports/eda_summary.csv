@@ -1,0 +1,7 @@
+,0
+n,2350.0
+corr_surface_price_pearson,0.7992305241116426
+corr_rooms_price,0.6887099375286305
+corr_bathrooms_price,0.5551737057322542
+corr_age_price,-0.10274711835020015
+corr_age_ppm2,-0.23753641242006182
