@@ -1,0 +1,7 @@
+# Linguist overrides — ensure GitHub detects Python as main language
+# Data and generated HTML are not code
+data/** linguist-vendored
+data/** linguist-documentation
+*.csv linguist-vendored
+*.html linguist-documentation
+reports/figures/** linguist-documentation
