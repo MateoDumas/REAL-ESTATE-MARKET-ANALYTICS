@@ -7,6 +7,8 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive-3F4F75)
 ![License](https://img.shields.io/badge/Data-Synthetic-lightgrey)
 
+![Real estate dashboard with filters, KPIs and prices by neighborhood](docs/dashboard.png)
+
 ### Business Problem
 A real estate agency wants to understand:
 - which neighborhoods are most expensive
